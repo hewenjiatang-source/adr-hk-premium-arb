@@ -136,7 +136,7 @@ python scripts/run_pair.py --hk 9988.HK --adr BABA --ratio 0.125 --start 2019-01
 python scripts/run_universe.py --start 2019-01-01
 python scripts/plot_universe.py
 
-# tests
+# tests (14 correctness tests in tests/test_core.py)
 pytest -q
 ```
 
